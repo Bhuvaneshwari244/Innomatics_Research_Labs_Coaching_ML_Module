@@ -23,7 +23,7 @@ This repository contains three projects covering classification, regression, and
 **Workflow:**
 - Load and inspect the dataset
 - Check data quality and explore feature distributions
-- Prepare features and target labels
+- Prepare features and target labels 
 - Split data into training and testing sets
 - Train a KNN classification model
 - Evaluate predictions using accuracy, confusion matrix, and classification metrics
