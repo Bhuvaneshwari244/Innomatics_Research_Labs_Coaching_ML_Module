@@ -10,7 +10,7 @@ This repository contains three projects covering classification, regression, and
 |---|---|---|---|---|
 | 01 | Banknote Authentication | Classification | K-Nearest Neighbors (KNN) | Banknote authenticity |
 | 02 | Concrete Compressive Strength Prediction | Regression | K-Nearest Neighbors (KNN) Regression | Concrete strength |
-| 03 | Restaurant Review Sentiment Analysis | Text Classification | Naïve Bayes | Restaurant customer reviews |
+| 03 | Restaurant Review Sentiment Analysis | Text Classification | Naïve Bayes | Restaurant customer reviews | 
 
 ---
 
