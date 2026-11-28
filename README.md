@@ -16,7 +16,7 @@ This repository contains three projects covering classification, regression, and
 
 ## 🧠 Projects
 
-### 1. Banknote Authentication — KNN Classification
+### 1. Banknote Authentication — KNN Classification 
 
 **Objective:** Predict whether a banknote is authentic or counterfeit based on numerical features.
 
