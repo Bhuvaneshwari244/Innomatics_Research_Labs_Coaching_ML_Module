@@ -42,7 +42,7 @@ This repository contains three projects covering classification, regression, and
 - Prepare the input features and continuous target
 - Split into training and testing data
 - Train and evaluate KNN regression models
-- Compare distance metrics and regression evaluation scores
+- Compare distance metrics and regression evaluation scores 
 
 **Reported evaluation:**
 
