@@ -14,7 +14,7 @@ This repository contains three projects covering classification, regression, and
 
 ---
 
-## 🧠 Projects
+## 🧠 Projects 
 
 ### 1. Banknote Authentication — KNN Classification 
 
