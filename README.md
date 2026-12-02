@@ -44,7 +44,7 @@ This repository contains three projects covering classification, regression, and
 - Train and evaluate KNN regression models
 - Compare distance metrics and regression evaluation scores 
 
-**Reported evaluation:**
+**Reported evaluation:** 
 
 | Metric | Score |
 |---|---:|
