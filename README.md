@@ -2,7 +2,7 @@
 
 A collection of hands-on Machine Learning assignments completed as part of the **Innomatics Research Labs ML Module**. The repository demonstrates end-to-end ML workflows—from understanding and preparing data to training, evaluating, comparing, and applying models.
 
-## 📌 Repository Overview
+## 📌 Repository Overview 
 
 This repository contains three projects covering classification, regression, and text sentiment analysis.
 
