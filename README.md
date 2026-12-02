@@ -32,7 +32,7 @@ This repository contains three projects covering classification, regression, and
 
 **Key learning:** Classification workflow, distance-based learning, train/test evaluation, and classification metrics.
 
-### 2. Concrete Compressive Strength Prediction — KNN Regression  
+### 2. Concrete Compressive Strength Prediction — KNN Regression   
 
 **Objective:** Estimate concrete compressive strength from its ingredient and age-related input features.
 
