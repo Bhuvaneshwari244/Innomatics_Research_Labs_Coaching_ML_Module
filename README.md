@@ -20,7 +20,7 @@ This repository contains three projects covering classification, regression, and
 
 **Objective:** Predict whether a banknote is authentic or counterfeit based on numerical features.
 
-**Workflow:**
+**Workflow:** 
 - Load and inspect the dataset
 - Check data quality and explore feature distributions
 - Prepare features and target labels 
