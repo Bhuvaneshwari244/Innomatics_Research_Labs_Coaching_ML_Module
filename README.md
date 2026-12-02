@@ -91,7 +91,7 @@ This repository contains three projects covering classification, regression, and
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🛠️ Tools & Technologies 
 
 - Python
 - Jupyter Notebook
