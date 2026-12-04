@@ -1,225 +1,224 @@
-# Innomatics Research Labs — Machine Learning Module    
+# Machine Learning Portfolio | Innomatics Research Labs
 
-A collection of hands-on Machine Learning assignments completed as part of the **Innomatics Research Labs ML Module**. The repository demonstrates end-to-end ML workflows—from understanding and preparing data to training, evaluating, comparing, and applying models.
+**A collection of Machine Learning projects, practical assignments, and hands-on implementations developed during my Machine Learning training at Innomatics Research Labs.**
 
-## 📌 Repository Overview 
-
-This repository contains three projects covering classification, regression, and text sentiment analysis.
-
-| Task | Project | ML Type | Algorithm | Dataset / Domain |
-|---|---|---|---|---|
-| 01 | Banknote Authentication | Classification | K-Nearest Neighbors (KNN) | Banknote authenticity |
-| 02 | Concrete Compressive Strength Prediction | Regression | K-Nearest Neighbors (KNN) Regression | Concrete strength |
-| 03 | Restaurant Review Sentiment Analysis | Text Classification | Naïve Bayes | Restaurant customer reviews | 
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)](https://opencv.org/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/)
 
 ---
 
-## 🧠 Projects 
+## Overview
 
-### 1. Banknote Authentication — KNN Classification 
+This repository showcases my practical learning and implementation of Machine Learning concepts through assignments, exercises, and end-to-end projects.
 
-**Objective:** Predict whether a banknote is authentic or counterfeit based on numerical features.
+It covers the complete machine learning development process, from data exploration and preprocessing to model development, evaluation, and deployment.
 
-**Workflow:** 
-- Load and inspect the dataset
-- Check data quality and explore feature distributions
-- Prepare features and target labels 
-- Split data into training and testing sets
-- Train a KNN classification model
-- Evaluate predictions using accuracy, confusion matrix, and classification metrics
+The primary objective is to strengthen my understanding of machine learning algorithms and develop practical problem-solving skills using real-world datasets.
 
-**Evaluation:** The notebook achieved **100% accuracy** on its test split. This result should be interpreted carefully because duplicate records were identified during review; duplicate handling and a fresh evaluation can help assess how well the model generalizes.
+## Project Portfolio
 
-**Key learning:** Classification workflow, distance-based learning, train/test evaluation, and classification metrics.
+### 01. Banknote Authentication – Classification
 
-### 2. Concrete Compressive Strength Prediction — KNN Regression   
+**Algorithm:** K-Nearest Neighbors (KNN)
 
-**Objective:** Estimate concrete compressive strength from its ingredient and age-related input features.
+Developed a classification model to identify authentic and counterfeit banknotes using numerical features.
 
-**Workflow:**
-- Load and inspect the dataset
-- Perform exploratory data analysis and check data quality
-- Prepare the input features and continuous target
-- Split into training and testing data
-- Train and evaluate KNN regression models
-- Compare distance metrics and regression evaluation scores 
+**Concepts Covered**
+- Exploratory Data Analysis
+- Data preprocessing
+- Feature scaling
+- KNN classification
+- Model evaluation
 
-**Reported evaluation:** 
+### 02. Concrete Compressive Strength – Regression
 
-| Metric | Score |
+**Algorithm:** K-Nearest Neighbors Regression
+
+Built a regression model to estimate concrete compressive strength based on its composition and age-related features.
+
+**Concepts Covered**
+- Data cleaning and exploration
+- Feature selection
+- StandardScaler
+- KNN Regression
+- Regression evaluation metrics
+
+**Model Performance**
+
+| Evaluation Metric | Result |
 |---|---:|
 | MAE | 7.1005 |
-| MSE | 83.9194 |
 | RMSE | 9.1608 |
-| R² | 0.7187 |
+| R² Score | 0.7187 |
 
-**Key learning:** Regression, distance-based prediction, model comparison, and interpreting error metrics.
+### 03. Restaurant Review Sentiment Analysis – NLP
 
-### 3. Restaurant Review Sentiment Analysis — Naïve Bayes
+**Algorithm:** Multinomial Naive Bayes
 
-**Objective:** Classify restaurant reviews as **Positive** or **Negative** using text-processing and Naïve Bayes models. The project also includes a Streamlit interface for interactive predictions.
- 
-**Workflow:**
-- Inspect the review dataset and sentiment labels
-- Clean column names and check missing/duplicate data
-- Explore sentiment balance and review lengths
-- Preprocess text (lowercase, contraction handling, remove unwanted characters, stopword filtering while preserving negation, and stemming)
-- Split into training and testing data
-- Build text features using CountVectorizer and TF-IDF
-- Train and compare Naïve Bayes variants
-- Evaluate models using accuracy, precision, recall, F1-score, and confusion matrices
-- Save the selected model and vectorizer
-- Use the saved artifacts in a Streamlit prediction app
+Developed a text classification application to identify restaurant reviews as positive or negative.
 
-**Model comparison (reported):**
+**Concepts Covered**
+- Text preprocessing
+- Tokenization
+- Stopword removal
+- CountVectorizer
+- TF-IDF
+- Naive Bayes classification
+- Model serialization
+- Streamlit deployment
 
-| Model / Features | Accuracy | Precision | Recall | F1-score |
-|---|---:|---:|---:|---:|
-| Multinomial NB + CountVectorizer | 81.0% | 79.81% | 83.0% | 81.37% |
-| Multinomial NB + TF-IDF | 79.0% | 76.36% | 84.0% | 80.0% |
-| Bernoulli NB + Binary Count Features | 79.5% | 77.57% | 83.0% | 80.19% |
+**Model Comparison**
 
-**Selected model:** Multinomial Naïve Bayes with CountVectorizer.
+| Model | Accuracy |
+|---|---:|
+| Multinomial NB + CountVectorizer | 81% |
+| Multinomial NB + TF-IDF | 79% |
+| Bernoulli NB | 79.5% |
 
-**App features:**
-- Enter a review and predict its sentiment
-- View Positive and Negative probability estimates
-- Clear the review field
-- Simple interactive Streamlit interface
+### 04. Fresh vs Rotten Fruit Classification – Computer Vision
 
-**Key learning:** NLP preprocessing, vectorization, Naïve Bayes comparison, model serialization, probability output, and building a simple ML app.
+**Algorithms:** KNN and Decision Tree
+
+Implemented an image classification project to distinguish fresh and rotten fruits using computer vision techniques.
+
+**Concepts Covered**
+- Image processing with OpenCV
+- Image preprocessing
+- Feature extraction
+- KNN classification
+- Decision Tree classification
+- Model comparison
+
+### 05. Loan Approval Prediction – Classification
+
+Developed a machine learning classification project to predict loan approval outcomes based on applicant information.
+
+**Concepts Covered**
+- Data analysis
+- Missing value treatment
+- Categorical encoding
+- Feature engineering
+- Classification algorithms
+- Model evaluation
 
 ---
 
-## 🛠️ Tools & Technologies 
+## Technical Skills
 
-- Python
-- Jupyter Notebook
-- Pandas and NumPy
-- Matplotlib / Seaborn (data visualization)
-- Scikit-learn
-- NLTK (text preprocessing)
-- Joblib (saving/loading trained model artifacts)
-- Streamlit (interactive application)
-- Git and GitHub (version control and project hosting)
+| Category | Technologies |
+|---|---|
+| Programming | Python, SQL |
+| Data Analysis | Pandas, NumPy |
+| Visualization | Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn |
+| Algorithms | KNN, Naive Bayes, Decision Tree |
+| NLP | NLTK, CountVectorizer, TF-IDF |
+| Computer Vision | OpenCV |
+| Development | Jupyter Notebook, VS Code |
+| Deployment | Streamlit |
+| Version Control | Git, GitHub |
 
----
+## Machine Learning Workflow
 
-## 📂 Suggested Repository Structure
+The projects follow a structured machine learning workflow:
+
+```text
+Problem Definition
+       |
+Data Collection
+       |
+Data Understanding & EDA
+       |
+Data Cleaning & Preprocessing
+       |
+Feature Engineering
+       |
+Train-Test Split
+       |
+Model Development
+       |
+Model Evaluation
+       |
+Model Selection
+       |
+Model Saving
+       |
+Deployment
+```
+
+## Repository Structure
 
 ```text
 Innomatics_Research_Labs_Coaching_ML_Module/
-├── Task_01_KNN_Classification/
-│   ├── notebook.ipynb
-│   └── dataset/                 # if included
-├── Task_02_KNN_Regression/
-│   ├── notebook.ipynb
-│   └── dataset/                 # if included
-├── Task_03_Naive_Bayes_Sentiment/
-│   ├── Navie Bayes.ipynb
-│   ├── app.py
-│   ├── sentiment_model.pkl
-│   ├── count_vectorizer.pkl
-│   ├── requirements.txt
-│   └── dataset/                 # if included
+│
+├── Docs/
+├── KNN/
+├── NLP/
+├── Navie Bayes/
+├── OpenCv/
+├── Project/
+├── Tasks/
+├── class/
+├── notes/
+│
+├── Business Problems.pdf
 └── README.md
 ```
 
-*Adjust the folder/file names in this example to match the actual names in the repository.*
+## Getting Started
 
----
-
-## 🚀 Getting Started
-
-### 1. Clone the repository
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/Bhuvaneshwari244/Innomatics_Research_Labs_Coaching_ML_Module.git
+```
+
+**2. Navigate to the repository**
+
+```bash
 cd Innomatics_Research_Labs_Coaching_ML_Module
 ```
 
-### 2. Create and activate a virtual environment (recommended)
-
-**Windows PowerShell:**
-
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-```
-
-### 3. Install dependencies
-
-Install the libraries needed for the notebooks:
+**3. Install the required libraries**
 
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter nltk joblib streamlit
+pip install pandas numpy matplotlib seaborn scikit-learn jupyter nltk opencv-python streamlit joblib
 ```
 
-If a project has its own `requirements.txt`, install it from that project folder:
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Run notebooks
-
-Launch Jupyter:
+**4. Launch Jupyter Notebook**
 
 ```bash
 jupyter notebook
 ```
 
-Open the relevant notebook and run the cells in order.
+Open the required notebook to explore and execute the implementations.
 
-### 5. Run the sentiment analysis app (Task 03)
+## Learning Outcomes
 
-From the Task 03 project directory, make sure the model and vectorizer files are present, then run:
+- Understanding fundamental Machine Learning concepts.
+- Applying classification and regression algorithms.
+- Performing data cleaning and exploratory analysis.
+- Developing NLP-based text classification applications.
+- Exploring image processing and computer vision.
+- Evaluating machine learning model performance.
+- Saving, loading, and deploying trained models.
+- Maintaining projects using Git and GitHub.
 
-```bash
-python -m streamlit run app.py
-```
-
-Streamlit will open the application in your browser. Enter a restaurant review and click **Analyze Sentiment** to view the predicted sentiment and probability estimates.
-
----
-
-## 📊 Skills Demonstrated
-
-- Data loading, inspection, and cleaning
-- Exploratory Data Analysis (EDA)
-- Feature and target preparation
-- Train/test splitting
-- Classification and regression
-- KNN and Naïve Bayes algorithms
-- Text preprocessing and feature extraction
-- Model evaluation and comparison
-- Saving and loading ML artifacts
-- Building an interactive ML application
-- Organizing and documenting projects with GitHub
-
----
-
-## ⚠️ Notes
-
-- Results are specific to the datasets and train/test splits used in the notebooks; they are not guarantees of performance on new data.
-- The Banknote Authentication notebook's reported perfect test accuracy warrants checking for duplicates or possible data leakage before treating it as generalizable.
-- For the sentiment app, the preprocessing logic used at inference time should remain consistent with the preprocessing used when training the model and vectorizer.
-- Dataset files may be omitted from GitHub if they are large, restricted, or not intended for redistribution. If omitted, provide a note explaining how to obtain them.
-
----
-
-## 👩‍💻 Author
+## About
 
 **Bhuvaneshwari Rebba**
 
-Machine Learning assignments and projects completed as part of the Innomatics Research Labs coaching/module.
+Machine Learning | Data Science | Data Analytics
+
+Machine Learning trainee at **Innomatics Research Labs**, building practical experience through hands-on assignments, algorithm implementations, and end-to-end projects.
+
+**GitHub:** [@Bhuvaneshwari244](https://github.com/Bhuvaneshwari244)
+
+**Repository:** [Innomatics Research Labs – Machine Learning Module](https://github.com/Bhuvaneshwari244/Innomatics_Research_Labs_Coaching_ML_Module)
 
 ---
 
-## 🔗 Repository
-
-[Innomatics Research Labs — Coaching ML Module](https://github.com/Bhuvaneshwari244/Innomatics_Research_Labs_Coaching_ML_Module)
-
----
-
-⭐ If you find this repository useful, feel free to explore the notebooks and project implementations.
+*Continuous Learning | Practical Implementation | Building Real-World Solutions*
