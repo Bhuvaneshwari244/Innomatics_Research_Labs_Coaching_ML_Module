@@ -106,6 +106,71 @@ Developed a machine learning classification project to predict loan approval out
 
 ---
 
+
+### 06. California Housing Price Prediction – Linear Regression
+
+**Algorithm:** Linear Regression
+
+**Objective:** Develop a regression model to predict median house values in California based on housing and demographic features.
+
+**Project Description:**
+
+Implemented a Linear Regression model using the California Housing dataset to understand the relationship between housing features and median property values.
+
+**Key Concepts Covered**
+- Dataset loading and exploration
+- Exploratory Data Analysis (EDA)
+- Feature and target separation
+- Train-test splitting
+- Feature scaling
+- Linear Regression model development
+- Model coefficients and interpretation
+- Actual vs predicted value comparison
+- Model prediction on new data
+
+**Technologies Used:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook.
+
+**Sample Prediction:** Predicted Median House Value: 2.4011 (in units of $100,000).
+
+---
+
+### 07. Breast Cancer Classification – Logistic Regression
+
+**Algorithm:** Logistic Regression
+
+**Objective:** Develop a binary classification model to classify breast tumors as Malignant or Benign using diagnostic features.
+
+**Project Description:**
+
+Built a Logistic Regression classification model using the Breast Cancer Wisconsin dataset. The model uses 30 numerical features to predict the classification outcome.
+
+**Key Concepts Covered**
+- Dataset loading and exploration
+- Exploratory Data Analysis
+- Feature and target separation
+- Train-test splitting
+- Feature scaling using StandardScaler
+- Logistic Regression model training
+- Binary classification
+- Prediction using `predict()`
+- Probability estimation using `predict_proba()`
+- Model evaluation
+- Interactive prediction interface using Gradio
+
+**Dataset Details**
+
+| Description | Value |
+|---|---:|
+| Total Features | 30 |
+| Training Samples | 455 |
+| Testing Samples | 114 |
+| Total Samples | 569 |
+
+**Technologies Used:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, StandardScaler, Gradio.
+
+**Deployment:** Gradio-based interactive interface for entering diagnostic features and generating predictions.
+
+
 ## Technical Skills
 
 | Category | Technologies |
