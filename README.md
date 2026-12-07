@@ -7,167 +7,489 @@
   <img src="https://img.shields.io/badge/NLP-Text%20Analytics-green" />
   <img src="https://img.shields.io/badge/Computer%20Vision-OpenCV-red?logo=opencv&logoColor=white" />
   <img src="https://img.shields.io/badge/Deployment-Gradio%20%7C%20Streamlit-orange" />
-  <img src="https://img.shields.io/badge/Status-Continuous%20Learning-brightgreen" />
 </p>
 
-## 🟦 1. Repository Overview
+## 🟦 1. About This Repository
 
 Welcome to my **Machine Learning Portfolio**, a collection of hands-on assignments, practical implementations, and end-to-end Machine Learning projects developed during my training at **Innomatics Research Labs**.
 
-This repository documents my learning journey in Machine Learning, covering supervised learning algorithms, regression, classification, Natural Language Processing (NLP), and Computer Vision.
+This repository documents my learning journey in Machine Learning, covering fundamental concepts, supervised learning algorithms, regression, classification, Natural Language Processing (NLP), and Computer Vision.
 
 It demonstrates the complete Machine Learning workflow, from data collection and exploratory data analysis to preprocessing, feature engineering, model development, evaluation, and deployment.
 
-The primary objective is to build strong practical knowledge of Machine Learning techniques and apply them to real-world datasets and business problems.
+The repository is designed to demonstrate both theoretical understanding and practical implementation of Machine Learning techniques using Python.
 
-## 🎯 2. Learning Objectives
+## 🧠 2. Introduction to Machine Learning
 
-- Understand fundamental Machine Learning concepts.
-- Explore supervised learning algorithms.
-- Implement regression and classification models.
-- Perform Exploratory Data Analysis (EDA).
-- Apply data cleaning and preprocessing techniques.
-- Understand feature engineering and feature scaling.
-- Build and evaluate Machine Learning models.
-- Explore Natural Language Processing techniques.
-- Implement Computer Vision applications.
-- Develop interactive prediction applications.
-- Apply Machine Learning concepts to practical problems.
+### What is Machine Learning?
 
-## 🛠️ 3. Technologies & Tools
+**Machine Learning (ML)** is a branch of Artificial Intelligence (AI) that enables computers to learn patterns from data and make predictions or decisions without being explicitly programmed for every individual task.
 
-| Category | Technologies |
+Instead of writing fixed rules for every situation, we train a Machine Learning model using historical data so that it can identify patterns and apply what it has learned to new data.
+
+**Example:**
+
+Consider a house price prediction system.
+
+- Input: Location, area, number of bedrooms, and house age.
+- Training: The model learns relationships between these features and historical house prices.
+- Output: Predicted house price for a new property.
+
+### How Does Machine Learning Work?
+
+1. Collect relevant data.
+2. Understand and analyze the data.
+3. Clean and preprocess the dataset.
+4. Select relevant features.
+5. Choose a suitable algorithm.
+6. Train the Machine Learning model.
+7. Evaluate model performance.
+8. Use the trained model to make predictions.
+
+### Artificial Intelligence vs Machine Learning vs Deep Learning
+
+| Concept | Explanation |
 |---|---|
-| Programming | Python, SQL |
-| Data Analysis | Pandas, NumPy |
-| Visualization | Matplotlib, Seaborn |
-| Machine Learning | Scikit-learn |
-| Classification | KNN, Logistic Regression, Naive Bayes, Decision Tree |
-| Regression | Linear Regression, KNN Regression |
-| NLP | NLTK, CountVectorizer, TF-IDF |
-| Computer Vision | OpenCV |
-| Deployment | Gradio, Streamlit |
-| Development | Jupyter Notebook, VS Code |
-| Version Control | Git, GitHub |
+| Artificial Intelligence (AI) | A broad field focused on creating systems that perform tasks requiring human-like intelligence. |
+| Machine Learning (ML) | A subset of AI that learns patterns from data. |
+| Deep Learning (DL) | A subset of ML that uses multi-layered artificial neural networks. |
 
-## 🧠 4. Machine Learning Concepts & Techniques
+## 🟣 3. Types of Machine Learning
 
-### 🔹 4.1 Exploratory Data Analysis (EDA)
+Machine Learning is broadly classified into four major types.
 
-- Data inspection and understanding
-- Statistical analysis
-- Missing value analysis
-- Duplicate detection
-- Univariate analysis
-- Bivariate analysis
-- Correlation analysis
-- Data visualization
+### 🔹 3.1 Supervised Learning
 
-### 🔹 4.2 Data Preprocessing
+**Definition:** Supervised Learning is a type of Machine Learning in which a model is trained using labeled data. Each training example contains input features and a known target output.
 
-- Missing value treatment
-- Duplicate removal
-- Data type conversion
-- Outlier analysis
-- Categorical encoding
-- Feature scaling
-- Standardization
-- Normalization
+The model learns the relationship between inputs and outputs and uses it to predict results for unseen data.
 
-### 🔹 4.3 Feature Engineering
+**Types of Supervised Learning:**
 
-- Feature selection
-- Feature extraction
-- Feature transformation
-- Input and target separation
-- Numerical feature handling
-- Categorical feature encoding
+**A. Regression**
 
-### 🔹 4.4 Model Training & Evaluation
+Regression is used to predict continuous numerical values.
 
-- Train-test splitting
-- Model fitting
-- Prediction
-- Actual vs predicted comparison
-- Classification evaluation
-- Regression evaluation
-- Model comparison
+Examples:
+- House price prediction.
+- Salary prediction.
+- Sales forecasting.
+- Temperature prediction.
 
-### 🔹 4.5 Model Deployment
+Common algorithms:
+- Linear Regression
+- Multiple Linear Regression
+- Polynomial Regression
+- Decision Tree Regression
+- Random Forest Regression
+- KNN Regression
 
-- Model serialization using Joblib
-- Model loading
-- Prediction interfaces
-- Gradio applications
-- Streamlit applications
+**B. Classification**
 
-## 📂 5. Project Portfolio
+Classification is used to predict discrete categories or class labels.
 
-### 🟢 Project 01: Banknote Authentication – Classification
+Examples:
+- Spam or Not Spam.
+- Benign or Malignant.
+- Loan Approved or Rejected.
+- Fresh or Rotten Fruit.
 
-**Algorithm:** K-Nearest Neighbors (KNN)
+Common algorithms:
+- Logistic Regression
+- K-Nearest Neighbors (KNN)
+- Naive Bayes
+- Decision Tree
+- Random Forest
+- Support Vector Machine (SVM)
 
-**Objective:** Develop a classification model to identify authentic and counterfeit banknotes using numerical features.
+### 🔹 3.2 Unsupervised Learning
+
+**Definition:** Unsupervised Learning is a type of Machine Learning in which models learn patterns and structures from unlabeled data without predefined target outputs.
+
+**Major Techniques:**
+
+| Technique | Explanation | Algorithms |
+|---|---|---|
+| Clustering | Groups similar data points together. | K-Means, DBSCAN, Hierarchical Clustering |
+| Dimensionality Reduction | Reduces the number of features while preserving useful information. | PCA |
+| Association | Identifies relationships and frequent patterns. | Apriori, FP-Growth |
+
+**Examples:**
+- Customer segmentation.
+- Product grouping.
+- Market basket analysis.
+- Anomaly detection.
+
+### 🔹 3.3 Semi-Supervised Learning
+
+**Definition:** Semi-Supervised Learning uses a combination of a small amount of labeled data and a larger amount of unlabeled data for model training.
+
+**Example:** Image classification when only a small percentage of images have labels.
+
+### 🔹 3.4 Reinforcement Learning
+
+**Definition:** Reinforcement Learning is a learning approach in which an agent interacts with an environment and learns through rewards and penalties.
+
+**Important Components:**
+- Agent – The learner or decision-maker.
+- Environment – The world in which the agent operates.
+- Action – A decision taken by the agent.
+- Reward – Feedback received after an action.
+- Policy – A strategy for selecting actions.
+
+**Examples:**
+- Game-playing systems.
+- Robotics.
+- Autonomous navigation.
+
+## 🟢 4. Important Machine Learning Concepts
+
+### 🔹 4.1 Dataset
+
+A dataset is a structured collection of information used for analysis and Machine Learning.
+
+**Types of Data:**
+
+- Numerical Data – Age, salary, price.
+- Categorical Data – Gender, city, product type.
+- Text Data – Reviews, comments, messages.
+- Image Data – Photographs and scanned images.
+
+### 🔹 4.2 Features and Target
+
+**Features (Independent Variables):**
+
+Input variables used by a model to make predictions.
+
+Example: Area, bedrooms, and location in house price prediction.
+
+**Target (Dependent Variable):**
+
+The output variable that the model tries to predict.
+
+Example: House price.
+
+```python
+X = df.drop('target', axis=1)
+y = df['target']
+```
+
+### 🔹 4.3 Training Data and Testing Data
+
+**Training Data:** Data used by the model to learn patterns.
+
+**Testing Data:** Unseen data used to evaluate how well the trained model performs.
+
+Common split ratios:
+- 80% Training / 20% Testing
+- 70% Training / 30% Testing
+
+```python
+from sklearn.model_selection import train_test_split
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=42
+)
+```
+
+### 🔹 4.4 Data Preprocessing
+
+Data preprocessing is the process of cleaning and transforming raw data into a suitable format for Machine Learning.
+
+**Important Techniques:**
+
+| Technique | Purpose |
+|---|---|
+| Missing Value Treatment | Handles incomplete records. |
+| Duplicate Removal | Removes repeated records. |
+| Encoding | Converts categorical values into numerical values. |
+| Feature Scaling | Brings numerical features to comparable scales. |
+| Outlier Treatment | Identifies and handles unusual observations. |
+| Data Type Conversion | Converts columns into appropriate data types. |
+
+**Encoding Methods:**
+
+- Label Encoding
+- Ordinal Encoding
+- One-Hot Encoding
+
+**Feature Scaling Methods:**
+
+- Standardization – Transforms features using mean and standard deviation.
+- Normalization – Scales values into a specified range, commonly 0 to 1.
+
+Example:
+
+```python
+from sklearn.preprocessing import StandardScaler
+
+scaler = StandardScaler()
+
+X_train_scaled = scaler.fit_transform(X_train)
+X_test_scaled = scaler.transform(X_test)
+```
+
+### 🔹 4.5 Overfitting and Underfitting
+
+**Overfitting:** A model learns training data too closely, including noise, and performs poorly on unseen data.
+
+**Underfitting:** A model fails to learn important patterns from the training data and performs poorly on both training and testing data.
+
+**Generalization:** The ability of a trained model to perform well on new, unseen data.
+
+## 🟠 5. Machine Learning Algorithms
+
+### 🔹 5.1 Linear Regression
+
+**Definition:** Linear Regression is a supervised learning algorithm used to predict continuous numerical values by modeling a linear relationship between independent variables and a dependent variable.
+
+**Types:**
+- Simple Linear Regression – Uses one independent variable.
+- Multiple Linear Regression – Uses two or more independent variables.
+
+**Mathematical Formula:**
+
+\[
+y = mx + c
+\]
+
+For multiple features:
+
+\[
+y = b_0+b_1x_1+b_2x_2+\cdots+b_nx_n
+\]
+
+Where:
+- \(y\) = Predicted output
+- \(x\) = Input feature
+- \(m\) = Slope
+- \(c\) = Intercept
+- \(b_i\) = Model coefficients
+
+**Working Principle:**
+
+The algorithm identifies the best-fitting line by minimizing the sum of squared differences between actual and predicted values.
+
+**Common Methods:**
+- Ordinary Least Squares (OLS)
+- Gradient Descent
+
+**Evaluation Metrics:**
+- MAE
+- MSE
+- RMSE
+- R² Score
+
+### 🔹 5.2 Logistic Regression
+
+**Definition:** Logistic Regression is a supervised learning algorithm used for classification problems. It estimates the probability that an observation belongs to a particular class.
+
+Despite its name, it is primarily used for classification.
+
+**Types:**
+- Binary Logistic Regression
+- Multinomial Logistic Regression
+- Ordinal Logistic Regression
+
+**Sigmoid Function:**
+
+\[
+\sigma(z)=\frac{1}{1+e^{-z}}
+\]
+
+The sigmoid function converts a numerical score into a probability between 0 and 1.
+
+**Important Methods:**
+- `fit()` – Trains the model.
+- `predict()` – Predicts class labels.
+- `predict_proba()` – Estimates class probabilities.
+
+**Evaluation Metrics:**
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- Confusion Matrix
+- ROC-AUC
+
+### 🔹 5.3 K-Nearest Neighbors (KNN)
+
+**Definition:** K-Nearest Neighbors is a supervised learning algorithm that predicts the output of a new data point based on the nearest observations in the training dataset.
+
+**Types:**
+- KNN Classification
+- KNN Regression
+
+**Working Principle:**
+
+1. Select the value of K.
+2. Calculate distances between the new data point and training points.
+3. Identify the K nearest neighbors.
+4. For classification, select the majority class.
+5. For regression, calculate the average of neighboring target values.
+
+**Distance Metrics:**
+- Euclidean Distance
+- Manhattan Distance
+- Minkowski Distance
+
+**Important Parameters:**
+- `n_neighbors`
+- `weights`
+- `metric`
+- `p`
+
+**Important Note:** Feature scaling is important for KNN because the algorithm relies on distance calculations.
+
+### 🔹 5.4 Naive Bayes
+
+**Definition:** Naive Bayes is a supervised probabilistic classification algorithm based on Bayes' Theorem. It assumes that features are conditionally independent given the class.
+
+**Bayes' Theorem:**
+
+\[
+P(A|B)=\frac{P(B|A)P(A)}{P(B)}
+\]
+
+**Types:**
+- Gaussian Naive Bayes – For continuous numerical features.
+- Multinomial Naive Bayes – Commonly used for count-based text features.
+- Bernoulli Naive Bayes – Suitable for binary features.
+
+**Applications:**
+- Sentiment Analysis
+- Spam Detection
+- Text Classification
+- Document Categorization
+
+### 🔹 5.5 Decision Tree
+
+**Definition:** A Decision Tree is a supervised learning algorithm that makes predictions through a tree-like structure of decision rules.
+
+**Important Components:**
+- Root Node – Starting point.
+- Decision Node – Represents a feature-based condition.
+- Branch – Represents the outcome of a condition.
+- Leaf Node – Represents the final prediction.
+
+**Splitting Criteria:**
+- Gini Impurity
+- Entropy
+- Information Gain
+
+**Types:**
+- Decision Tree Classifier
+- Decision Tree Regressor
+
+## 📊 6. Model Evaluation Techniques
+
+Model evaluation helps determine how well a trained Machine Learning model performs on unseen data.
+
+### 🔹 6.1 Regression Metrics
+
+| Metric | Explanation |
+|---|---|
+| MAE | Average absolute difference between actual and predicted values. |
+| MSE | Average squared prediction error. |
+| RMSE | Square root of MSE, expressed in the target's units. |
+| R² Score | Measures the proportion of target variance explained by the model. |
+
+### 🔹 6.2 Classification Metrics
+
+| Metric | Explanation |
+|---|---|
+| Accuracy | Proportion of correctly classified observations. |
+| Precision | Proportion of positive predictions that are correct. |
+| Recall | Proportion of actual positive cases correctly identified. |
+| F1-Score | Harmonic mean of precision and recall. |
+| Confusion Matrix | Summarizes correct and incorrect predictions. |
+| ROC-AUC | Measures the model's ability to distinguish between classes across thresholds. |
+
+**Confusion Matrix Components:**
+
+- True Positive (TP)
+- True Negative (TN)
+- False Positive (FP)
+- False Negative (FN)
+
+**Important Formulas:**
+
+\[
+Accuracy=\frac{TP+TN}{TP+TN+FP+FN}
+\]
+
+\[
+Precision=\frac{TP}{TP+FP}
+\]
+
+\[
+Recall=\frac{TP}{TP+FN}
+\]
+
+\[
+F1=2\times\frac{Precision\times Recall}{Precision+Recall}
+\]
+
+## 📁 7. Practical Project Portfolio
+
+### 🟢 Project 01: Banknote Authentication – KNN Classification
+
+**Objective:** Classify banknotes as authentic or counterfeit using numerical features.
+
+**Algorithm:** K-Nearest Neighbors Classifier.
 
 **Techniques & Methods:**
 - Exploratory Data Analysis
 - Data preprocessing
 - Feature scaling
+- Euclidean distance
 - KNN classification
-- Distance-based classification
 - Model evaluation
 
-**Key Concepts:**
+**Concepts Applied:**
 - Supervised Learning
-- Classification
-- K-Nearest Neighbors
-- Feature Scaling
+- Binary Classification
+- Distance-Based Learning
 
-### 🟢 Project 02: Concrete Compressive Strength – Regression
-
-**Algorithm:** K-Nearest Neighbors Regression
+### 🟢 Project 02: Concrete Compressive Strength – KNN Regression
 
 **Objective:** Predict concrete compressive strength based on its composition and age-related features.
 
+**Algorithm:** K-Nearest Neighbors Regressor.
+
 **Techniques & Methods:**
 - Data cleaning
-- Exploratory Data Analysis
 - Duplicate removal
-- Feature selection
-- StandardScaler
+- Exploratory Data Analysis
+- Feature scaling using StandardScaler
 - KNN Regression
 - Regression evaluation metrics
 
 **Model Performance:**
 
-| Evaluation Metric | Result |
+| Metric | Result |
 |---|---:|
 | MAE | 7.1005 |
 | RMSE | 9.1608 |
 | R² Score | 0.7187 |
 
-**Key Concepts:**
-- Regression Analysis
-- Distance-Based Prediction
-- Feature Scaling
-- Model Evaluation
+**Interpretation:** The model explains approximately 71.87% of the variation in the target values on the test dataset.
 
 ### 🟢 Project 03: Restaurant Review Sentiment Analysis – NLP
 
-**Algorithm:** Multinomial Naive Bayes
+**Objective:** Classify restaurant reviews as positive or negative.
 
-**Objective:** Develop a text classification application to identify restaurant reviews as positive or negative.
+**Algorithm:** Naive Bayes.
 
 **Techniques & Methods:**
 - Text preprocessing
 - Tokenization
 - Stopword removal
-- Text vectorization
 - CountVectorizer
-- TF-IDF
+- TF-IDF Vectorization
 - Multinomial Naive Bayes
 - Bernoulli Naive Bayes
-- Model serialization
+- Model comparison
 - Streamlit deployment
 
 **Model Comparison:**
@@ -178,37 +500,38 @@ The primary objective is to build strong practical knowledge of Machine Learning
 | Multinomial NB + TF-IDF | 79% |
 | Bernoulli NB | 79.5% |
 
-**Key Concepts:**
+**Concepts Applied:**
 - Natural Language Processing
 - Text Classification
 - Sentiment Analysis
-- Bag of Words
-- TF-IDF Vectorization
+- Probabilistic Classification
 
 ### 🟢 Project 04: Fresh vs Rotten Fruit Classification – Computer Vision
 
-**Algorithms:** KNN and Decision Tree
+**Objective:** Classify fruit images into fresh and rotten categories.
 
-**Objective:** Classify fruit images into fresh and rotten categories using Computer Vision techniques.
+**Algorithms:**
+- K-Nearest Neighbors
+- Decision Tree
 
 **Techniques & Methods:**
-- Image loading and processing
-- OpenCV image preprocessing
+- Image loading
+- Image preprocessing
+- OpenCV
 - Feature extraction
 - Image classification
-- KNN classification
-- Decision Tree classification
 - Model comparison
 
-**Key Concepts:**
+**Concepts Applied:**
 - Computer Vision
 - Image Processing
 - Image Classification
-- Supervised Learning
 
-### 🟢 Project 05: Loan Approval Prediction – Classification
+### 🟢 Project 05: Loan Approval Prediction
 
-**Objective:** Develop a Machine Learning classification model to predict loan approval outcomes based on applicant information.
+**Objective:** Predict whether a loan application will be approved or rejected based on applicant information.
+
+**Problem Type:** Classification.
 
 **Techniques & Methods:**
 - Data understanding
@@ -216,71 +539,64 @@ The primary objective is to build strong practical knowledge of Machine Learning
 - Missing value treatment
 - Categorical encoding
 - Feature engineering
-- Input and target separation
 - Train-test splitting
-- Classification algorithms
+- Classification modeling
 - Model evaluation
 
-**Key Concepts:**
+**Concepts Applied:**
 - Binary Classification
+- Predictive Analytics
 - Data Preprocessing
 - Feature Engineering
-- Predictive Analytics
 
 ### 🟢 Project 06: California Housing Price Prediction – Linear Regression
 
-**Algorithm:** Linear Regression
-
-**Dataset:** California Housing Dataset
-
 **Objective:** Predict median house values in California based on housing and demographic features.
 
+**Algorithm:** Linear Regression.
+
 **Techniques & Methods:**
-- Dataset loading and exploration
-- Exploratory Data Analysis
+- Dataset exploration
+- EDA
 - Feature and target separation
 - Train-test splitting
 - Feature scaling
-- Linear Regression model training
-- Model coefficients interpretation
-- Actual vs predicted comparison
+- Linear Regression
+- Coefficient interpretation
 - Prediction on new data
 
 **Sample Prediction:**
 
-| Metric | Result |
+| Description | Result |
 |---|---:|
 | Predicted Median House Value | 2.4011 |
 | Unit | $100,000 |
 
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook.
-
-**Key Concepts:**
-- Simple and Multiple Linear Regression
+**Concepts Applied:**
+- Multiple Linear Regression
 - Regression Coefficients
 - Continuous Value Prediction
-- Regression Analysis
+- Model Interpretation
 
 ### 🟢 Project 07: Breast Cancer Classification – Logistic Regression
 
-**Algorithm:** Logistic Regression
+**Objective:** Classify breast tumors as Malignant or Benign using diagnostic features.
 
-**Dataset:** Breast Cancer Wisconsin Dataset
+**Algorithm:** Logistic Regression.
 
-**Objective:** Develop a binary classification model to classify breast tumors as Malignant or Benign using diagnostic features.
+**Dataset:** Breast Cancer Wisconsin Dataset.
 
 **Techniques & Methods:**
-- Dataset loading and exploration
+- Dataset loading
 - Exploratory Data Analysis
 - Feature and target separation
 - Train-test splitting
 - StandardScaler
 - Logistic Regression
-- Binary classification
-- `predict()` for class prediction
-- `predict_proba()` for probability estimation
-- Model evaluation
-- Interactive prediction using Gradio
+- `predict()`
+- `predict_proba()`
+- Classification evaluation
+- Gradio-based interactive prediction
 
 **Dataset Details:**
 
@@ -291,95 +607,56 @@ The primary objective is to build strong practical knowledge of Machine Learning
 | Training Samples | 455 |
 | Testing Samples | 114 |
 
-**Deployment:** Gradio-based interactive interface for entering diagnostic features and generating predictions.
+**Deployment:** Gradio interactive application for entering diagnostic feature values and generating model predictions.
 
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, StandardScaler, Gradio.
-
-**Key Concepts:**
-- Logistic Regression
+**Concepts Applied:**
 - Binary Classification
 - Sigmoid Function
 - Probability Estimation
 - Classification Prediction
 
-## 🔄 6. End-to-End Machine Learning Workflow
+*Note: This is an educational classification project, not a clinically validated diagnostic tool.*
 
-The projects follow a structured Machine Learning workflow:
+## 🔄 8. End-to-End Machine Learning Workflow
 
-```text
-Problem Definition
-       |
-       ▼
-Objective Identification
-       |
-       ▼
-Data Collection
-       |
-       ▼
-Data Understanding & EDA
-       |
-       ▼
-Data Cleaning & Preprocessing
-       |
-       ▼
-Feature Engineering
-       |
-       ▼
-Input & Output Separation
-       |
-       ▼
-Train-Test Split
-       |
-       ▼
-Model Development
-       |
-       ▼
-Model Evaluation
-       |
-       ▼
-Model Selection
-       |
-       ▼
-Model Saving
-       |
-       ▼
-Model Loading & Testing
-       |
-       ▼
-Deployment
-```
+The following workflow summarizes the stages involved in building a Machine Learning solution.
 
-## 📁 7. Repository Structure
+| Stage | Explanation |
+|---|---|
+| Problem Statement | Identify the real-world problem. |
+| Objective | Define what the model should achieve. |
+| Data Collection | Gather relevant data. |
+| Data Ingestion | Import data into the working environment. |
+| Data Understanding | Explore structure, statistics, and distributions. |
+| EDA | Identify patterns, relationships, and anomalies. |
+| Feature Engineering | Create, select, and transform useful features. |
+| Input and Output Separation | Separate independent variables and target. |
+| Train-Test Split | Divide data for training and evaluation. |
+| Data Preprocessing | Clean, encode, and scale features. |
+| Model Building | Select and train an appropriate algorithm. |
+| Model Evaluation | Measure model performance. |
+| Model Selection | Select a suitable model based on evaluation. |
+| Model Saving | Save the trained model. |
+| Model Loading | Load the saved model for predictions. |
+| Deployment | Make the model accessible through an application. |
+| Monitoring | Observe model performance after deployment. |
 
-```text
-Innomatics_Research_Labs_Coaching_ML_Module/
-│
-├── Docs/
-│
-├── KNN/
-│
-├── Linear Regression/
-│
-├── NLP/
-│
-├── Navie Bayes/
-│
-├── OpenCv/
-│
-├── Project/
-│
-├── Tasks/
-│
-├── class/
-│
-├── notes/
-│
-├── Business Problems.pdf
-│
-└── README.md
-```
+## 💻 9. Common Python Libraries & Their Uses
 
-## 🚀 8. Getting Started
+| Library | Purpose |
+|---|---|
+| Pandas | Data manipulation and analysis |
+| NumPy | Numerical computations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Machine Learning algorithms and preprocessing |
+| NLTK | Natural Language Processing |
+| OpenCV | Computer Vision and image processing |
+| Joblib | Model serialization |
+| Gradio | Interactive Machine Learning applications |
+| Streamlit | Data applications and dashboards |
+
+## 🚀 10. How to Run This Repository
 
 **Step 1: Clone the repository**
 
@@ -387,13 +664,13 @@ Innomatics_Research_Labs_Coaching_ML_Module/
 git clone https://github.com/Bhuvaneshwari244/Innomatics_Research_Labs_Coaching_ML_Module.git
 ```
 
-**Step 2: Navigate to the repository**
+**Step 2: Navigate to the folder**
 
 ```bash
 cd Innomatics_Research_Labs_Coaching_ML_Module
 ```
 
-**Step 3: Install the required libraries**
+**Step 3: Install commonly required libraries**
 
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn jupyter nltk opencv-python gradio streamlit joblib
@@ -407,26 +684,29 @@ jupyter notebook
 
 **Step 5:** Navigate to the required project folder and execute the notebook cells sequentially.
 
-## 🎓 9. Skills & Learning Outcomes
+*Note: Individual projects may require additional dependencies or datasets.*
 
-Through this Machine Learning training, I have gained practical experience in:
+## 🎓 11. Skills & Learning Outcomes
+
+Through this training and practical implementation, I have developed knowledge and experience in:
 
 - Python Programming
-- Data Analysis and Visualization
+- Artificial Intelligence and Machine Learning Fundamentals
+- Supervised and Unsupervised Learning Concepts
+- Regression and Classification
 - Exploratory Data Analysis
 - Data Cleaning and Preprocessing
 - Feature Engineering
-- Regression Algorithms
-- Classification Algorithms
+- Feature Scaling and Encoding
+- Model Training and Evaluation
 - Natural Language Processing
 - Computer Vision
-- Model Evaluation
-- Model Serialization
+- Model Saving and Loading
 - Interactive Application Development
 - Machine Learning Deployment
 - Git and GitHub
 
-## 👩‍💻 10. About Me
+## 👩‍💻 12. About Me
 
 **Bhuvaneshwari Rebba**
 
@@ -434,9 +714,9 @@ Aspiring Data Analyst | Machine Learning | Data Science | Python | SQL | Power B
 
 Machine Learning trainee at **Innomatics Research Labs**, building practical experience through hands-on assignments, algorithm implementations, and end-to-end projects.
 
-🔗 **GitHub:** [Bhuvaneshwari244](https://github.com/Bhuvaneshwari244)
+🔗 **GitHub Profile:** [Bhuvaneshwari244](https://github.com/Bhuvaneshwari244)
 
-🔗 **Repository:** [Innomatics Research Labs – Machine Learning Module](https://github.com/Bhuvaneshwari244/Innomatics_Research_Labs_Coaching_ML_Module)
+🔗 **Machine Learning Repository:** [Innomatics Research Labs – ML Module](https://github.com/Bhuvaneshwari244/Innomatics_Research_Labs_Coaching_ML_Module)
 
 ---
 
@@ -445,9 +725,9 @@ Machine Learning trainee at **Innomatics Research Labs**, building practical exp
 </p>
 
 <p align="center">
-  <b>Continuous Learning | Practical Implementation | Building Real-World Solutions</b>
+  <b>Learn | Implement | Analyze | Build | Improve</b>
 </p>
 
 <p align="center">
-  #MachineLearning #Python #DataScience #ScikitLearn #NLP #ComputerVision #InnomaticsResearchLabs
+  #MachineLearning #Python #DataScience #ArtificialIntelligence #ScikitLearn #NLP #ComputerVision #InnomaticsResearchLabs
 </p>
