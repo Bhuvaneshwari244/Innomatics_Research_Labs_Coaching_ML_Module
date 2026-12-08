@@ -17,7 +17,7 @@ This repository documents my learning journey in Machine Learning, covering fund
 
 It demonstrates the complete Machine Learning workflow, from data collection and exploratory data analysis to preprocessing, feature engineering, model development, evaluation, and deployment.
 
-The repository is designed to demonstrate both theoretical understanding and practical implementation of Machine Learning techniques using Python.
+The repository is designed to demonstrate both theoretical understanding and practical implementation of Machine Learning techniques using Python. 
 
 ## 🧠 2. Introduction to Machine Learning
 
