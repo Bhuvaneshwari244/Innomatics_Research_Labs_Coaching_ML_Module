@@ -11,7 +11,7 @@
 
 ## 🟦 1. About This Repository
 
-Welcome to my **Machine Learning Portfolio**, a collection of hands-on assignments, practical implementations, and end-to-end Machine Learning projects developed during my training at **Innomatics Research Labs**.
+Welcome to my **Machine Learning Portfolio**, a collection of hands-on assignments, practical implementations, and end-to-end Machine Learning projects developed during my training at **Innomatics Research Labs**. 
 
 This repository documents my learning journey in Machine Learning, covering fundamental concepts, supervised learning algorithms, regression, classification, Natural Language Processing (NLP), and Computer Vision.
 
