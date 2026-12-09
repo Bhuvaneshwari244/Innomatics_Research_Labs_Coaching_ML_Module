@@ -1,8 +1,22 @@
 # 🤖 Machine Learning Portfolio | Innomatics Research Labs
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-Programming-3776AB?logo=python&logoColor=white](https://img.shields.io/badge/Python-Programming-3776AB?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Machine%20Learning-Scikit--Learn-F7931E?logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Machine%20Learning-Scikit--Learn-F7931E?logo=scikitlearn\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Data%20Analysis-Pandas%20%7C%20NumPy-150458?logo=pandas&logoColor=white](https://img.shields.io/badge/Data%20Analysis-Pandas%20%7C%20NumPy-150458?logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NLP-Natural%20Language%20Processing-5A5A5A](https://img.shields.io/badge/NLP-Natural%20Language%20Processing-5A5A5A)" />   \<img src="[https://img.shields.io/badge/Computer%20Vision-OpenCV-5C3EE8?logo=opencv&logoColor=white](https://img.shields.io/badge/Computer%20Vision-OpenCV-5C3EE8?logo=opencv\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter\&logoColor=white)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Programming-3776AB?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-Scikit--Learn-F7931E?logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data%20Analysis-Pandas%20%7C%20NumPy-150458?logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NLP-Natural%20Language%20Processing-5A5A5A" />
+  <img src="https://img.shields.io/badge/Computer%20Vision-OpenCV-5C3EE8?logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white" />
+</p>
 
-\<p align="center">   \<strong>Programming Language:\</strong> Python   \<br/>   \<strong>Libraries & Frameworks:\</strong> Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, NLTK, OpenCV, Streamlit, Gradio   \<br/>   \<strong>Techniques:\</strong> EDA, Data Cleaning, Feature Engineering, Encoding, Feature Scaling, Model Evaluation, NLP, Image Processing   \<br/>   \<strong>Methods:\</strong> Train-Test Split, Cross-Validation, Standardization, One-Hot Encoding, TF-IDF, CountVectorizer   \<br/>   \<strong>Algorithms:\</strong> Linear Regression, Logistic Regression, KNN, Naive Bayes, Decision Tree, Random Forest, SVM   \<br/>   \<strong>Development Environment:\</strong> Jupyter Notebook, Git, GitHub \</p>
+<p align="center">
+  <strong>Programming Language:</strong> Python<br/>
+  <strong>Libraries & Frameworks:</strong> Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, NLTK, OpenCV, Streamlit, Gradio<br/>
+  <strong>Techniques:</strong> EDA, Data Cleaning, Feature Engineering, Encoding, Feature Scaling, Model Evaluation, NLP, Image Processing<br/>
+  <strong>Methods:</strong> Train-Test Split, Cross-Validation, Standardization, One-Hot Encoding, TF-IDF, CountVectorizer<br/>
+  <strong>Algorithms:</strong> Linear Regression, Logistic Regression, KNN, Naive Bayes, Decision Tree, Random Forest, SVM<br/>
+  <strong>Development Environment:</strong> Jupyter Notebook, Git, GitHub
+</p>
 
 ---
 
@@ -53,11 +67,11 @@ Instead of writing fixed rules for every situation, we train a Machine Learning 
 
 ### Artificial Intelligence vs Machine Learning vs Deep Learning
 
-| Concept                      | Explanation                                                                                     |
-| ---------------------------- | ----------------------------------------------------------------------------------------------- |
+| Concept | Explanation |
+|---|---|
 | Artificial Intelligence (AI) | A broad field focused on creating systems that perform tasks requiring human-like intelligence. |
-| Machine Learning (ML)        | A subset of AI that learns patterns from data.                                                  |
-| Deep Learning (DL)           | A subset of ML that uses multi-layered artificial neural networks.                              |
+| Machine Learning (ML) | A subset of AI that learns patterns from data. |
+| Deep Learning (DL) | A subset of ML that uses multi-layered artificial neural networks. |
 
 ## 🟣 3. Types of Machine Learning
 
@@ -112,11 +126,11 @@ Common algorithms:
 
 Unsupervised Learning uses unlabeled data to discover hidden patterns and structures.
 
-| Technique                | Purpose                           | Algorithms                               |
-| ------------------------ | --------------------------------- | ---------------------------------------- |
-| Clustering               | Groups similar data points        | K-Means, DBSCAN, Hierarchical Clustering |
-| Dimensionality Reduction | Reduces the number of features    | PCA                                      |
-| Association              | Identifies frequent relationships | Apriori, FP-Growth                       |
+| Technique | Purpose | Algorithms |
+|---|---|---|
+| Clustering | Groups similar data points | K-Means, DBSCAN, Hierarchical Clustering |
+| Dimensionality Reduction | Reduces the number of features | PCA |
+| Association | Identifies frequent relationships | Apriori, FP-Growth |
 
 Examples:
 
@@ -195,14 +209,14 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 Data preprocessing is the process of cleaning and transforming raw data into a suitable format for Machine Learning.
 
-| Technique               | Purpose                                            |
-| ----------------------- | -------------------------------------------------- |
-| Missing Value Treatment | Handles incomplete records.                        |
-| Duplicate Removal       | Removes repeated records.                          |
-| Encoding                | Converts categorical values into numerical values. |
-| Feature Scaling         | Brings numerical features to comparable scales.    |
-| Outlier Treatment       | Identifies and handles unusual observations.       |
-| Data Type Conversion    | Converts columns into appropriate data types.      |
+| Technique | Purpose |
+|---|---|
+| Missing Value Treatment | Handles incomplete records. |
+| Duplicate Removal | Removes repeated records. |
+| Encoding | Converts categorical values into numerical values. |
+| Feature Scaling | Brings numerical features to comparable scales. |
+| Outlier Treatment | Identifies and handles unusual observations. |
+| Data Type Conversion | Converts columns into appropriate data types. |
 
 **Encoding Methods:**
 
@@ -236,19 +250,19 @@ The scaler is fitted only on training data to avoid data leakage.
 
 ### 4.6 Important Data Analysis Terms
 
-| Term             | Meaning                                                 |
-| ---------------- | ------------------------------------------------------- |
-| Rows             | Individual records or observations in a dataset.        |
-| Columns          | Attributes or variables describing the records.         |
-| Shape            | Number of rows and columns.                             |
-| `head()`         | Displays the first five records by default.             |
-| `tail()`         | Displays the last five records by default.              |
-| `info()`         | Displays column names, data types, and non-null counts. |
-| `describe()`     | Generates descriptive statistics.                       |
-| `isnull()`       | Identifies missing values.                              |
-| `duplicated()`   | Identifies duplicate records.                           |
-| `value_counts()` | Counts unique values in a column.                       |
-| Correlation      | Measures the relationship between numerical variables.  |
+| Term | Meaning |
+|---|---|
+| Rows | Individual records or observations in a dataset. |
+| Columns | Attributes or variables describing the records. |
+| Shape | Number of rows and columns. |
+| `head()` | Displays the first five records by default. |
+| `tail()` | Displays the last five records by default. |
+| `info()` | Displays column names, data types, and non-null counts. |
+| `describe()` | Generates descriptive statistics. |
+| `isnull()` | Identifies missing values. |
+| `duplicated()` | Identifies duplicate records. |
+| `value_counts()` | Counts unique values in a column. |
+| Correlation | Measures the relationship between numerical variables. |
 
 ## 🟠 5. Machine Learning Algorithms
 
@@ -263,15 +277,15 @@ Linear Regression is a supervised learning algorithm used to predict continuous 
 
 **Mathematical Formula:**
 
-[
+\[
 y = mx + c
-]
+\]
 
 For multiple features:
 
-[
+\[
 y = b_0+b_1x_1+b_2x_2+\cdots+b_nx_n
-]
+\]
 
 **Common Methods:**
 
@@ -299,9 +313,9 @@ Despite its name, it is primarily used for classification.
 
 **Sigmoid Function:**
 
-[
+\[
 \sigma(z)=\frac{1}{1+e^{-z}}
-]
+\]
 
 Important methods:
 
@@ -347,9 +361,9 @@ Naive Bayes is a supervised probabilistic classification algorithm based on Baye
 
 **Bayes' Theorem:**
 
-[
+\[
 P(A|B)=\frac{P(B|A)P(A)}{P(B)}
-]
+\]
 
 **Types:**
 
@@ -428,23 +442,23 @@ Model evaluation helps determine how well a trained Machine Learning model perfo
 
 ### 6.1 Regression Metrics
 
-| Metric   | Explanation                                                        |
-| -------- | ------------------------------------------------------------------ |
-| MAE      | Average absolute difference between actual and predicted values.   |
-| MSE      | Average squared prediction error.                                  |
-| RMSE     | Square root of MSE, expressed in the target's units.               |
+| Metric | Explanation |
+|---|---|
+| MAE | Average absolute difference between actual and predicted values. |
+| MSE | Average squared prediction error. |
+| RMSE | Square root of MSE, expressed in the target's units. |
 | R² Score | Measures the proportion of target variance explained by the model. |
 
 ### 6.2 Classification Metrics
 
-| Metric           | Explanation                                                                    |
-| ---------------- | ------------------------------------------------------------------------------ |
-| Accuracy         | Proportion of correctly classified observations.                               |
-| Precision        | Proportion of positive predictions that are correct.                           |
-| Recall           | Proportion of actual positive cases correctly identified.                      |
-| F1-Score         | Harmonic mean of precision and recall.                                         |
-| Confusion Matrix | Summarizes correct and incorrect predictions.                                  |
-| ROC-AUC          | Measures the model's ability to distinguish between classes across thresholds. |
+| Metric | Explanation |
+|---|---|
+| Accuracy | Proportion of correctly classified observations. |
+| Precision | Proportion of positive predictions that are correct. |
+| Recall | Proportion of actual positive cases correctly identified. |
+| F1-Score | Harmonic mean of precision and recall. |
+| Confusion Matrix | Summarizes correct and incorrect predictions. |
+| ROC-AUC | Measures the model's ability to distinguish between classes across thresholds. |
 
 **Confusion Matrix Components:**
 
@@ -491,10 +505,10 @@ This repository contains practical assignments and projects covering regression,
 
 **Model Performance:**
 
-| Metric   | Result |
-| -------- | -----: |
-| MAE      | 7.1005 |
-| RMSE     | 9.1608 |
+| Metric | Result |
+|---|---:|
+| MAE | 7.1005 |
+| RMSE | 9.1608 |
 | R² Score | 0.7187 |
 
 The model explains approximately 71.87% of the variation in the target values on the test dataset.
@@ -519,11 +533,11 @@ The model explains approximately 71.87% of the variation in the target values on
 
 **Model Comparison:**
 
-| Model                            | Accuracy |
-| -------------------------------- | -------: |
-| Multinomial NB + CountVectorizer |      81% |
-| Multinomial NB + TF-IDF          |      79% |
-| Bernoulli NB                     |    79.5% |
+| Model | Accuracy |
+|---|---:|
+| Multinomial NB + CountVectorizer | 81% |
+| Multinomial NB + TF-IDF | 79% |
+| Bernoulli NB | 79.5% |
 
 ### 🟢 Project 04: Fresh vs Rotten Fruit Classification – Computer Vision
 
@@ -594,10 +608,10 @@ The model explains approximately 71.87% of the variation in the target values on
 
 **Sample Prediction:**
 
-| Description                  |   Result |
-| ---------------------------- | -------: |
-| Predicted Median House Value |   2.4011 |
-| Unit                         | $100,000 |
+| Description | Result |
+|---|---:|
+| Predicted Median House Value | 2.4011 |
+| Unit | $100,000 |
 
 ### 🟢 Project 07: Breast Cancer Classification – Logistic Regression
 
@@ -609,12 +623,12 @@ The model explains approximately 71.87% of the variation in the target values on
 
 **Dataset Details:**
 
-| Description      | Value |
-| ---------------- | ----: |
-| Total Samples    |   569 |
-| Total Features   |    30 |
-| Training Samples |   455 |
-| Testing Samples  |   114 |
+| Description | Value |
+|---|---:|
+| Total Samples | 569 |
+| Total Features | 30 |
+| Training Samples | 455 |
+| Testing Samples | 114 |
 
 **Techniques & Methods:**
 
@@ -787,40 +801,40 @@ Telecommunication companies need to identify customers who may leave their servi
 
 The following workflow summarizes the stages involved in building a Machine Learning solution.
 
-| Stage                       | Explanation                                       |
-| --------------------------- | ------------------------------------------------- |
-| Problem Statement           | Identify the real-world problem.                  |
-| Objective                   | Define what the model should achieve.             |
-| Data Collection             | Gather relevant data.                             |
-| Data Ingestion              | Import data into the working environment.         |
-| Data Understanding          | Explore structure, statistics, and distributions. |
-| EDA                         | Identify patterns, relationships, and anomalies.  |
-| Feature Engineering         | Create, select, and transform useful features.    |
-| Input and Output Separation | Separate independent variables and target.        |
-| Train-Test Split            | Divide data for training and evaluation.          |
-| Data Preprocessing          | Clean, encode, and scale features.                |
-| Model Building              | Select and train an appropriate algorithm.        |
-| Model Evaluation            | Measure model performance.                        |
-| Model Selection             | Select a suitable model based on evaluation.      |
-| Model Saving                | Save the trained model.                           |
-| Model Loading               | Load the saved model for predictions.             |
-| Deployment                  | Make the model accessible through an application. |
-| Monitoring                  | Observe model performance after deployment.       |
+| Stage | Explanation |
+|---|---|
+| Problem Statement | Identify the real-world problem. |
+| Objective | Define what the model should achieve. |
+| Data Collection | Gather relevant data. |
+| Data Ingestion | Import data into the working environment. |
+| Data Understanding | Explore structure, statistics, and distributions. |
+| EDA | Identify patterns, relationships, and anomalies. |
+| Feature Engineering | Create, select, and transform useful features. |
+| Input and Output Separation | Separate independent variables and target. |
+| Train-Test Split | Divide data for training and evaluation. |
+| Data Preprocessing | Clean, encode, and scale features. |
+| Model Building | Select and train an appropriate algorithm. |
+| Model Evaluation | Measure model performance. |
+| Model Selection | Select a suitable model based on evaluation. |
+| Model Saving | Save the trained model. |
+| Model Loading | Load the saved model for predictions. |
+| Deployment | Make the model accessible through an application. |
+| Monitoring | Observe model performance after deployment. |
 
 ## 🧰 9. Common Python Libraries & Their Uses
 
-| Library      | Purpose                                       |
-| ------------ | --------------------------------------------- |
-| Pandas       | Data manipulation and analysis                |
-| NumPy        | Numerical computations                        |
-| Matplotlib   | Data visualization                            |
-| Seaborn      | Statistical visualization                     |
+| Library | Purpose |
+|---|---|
+| Pandas | Data manipulation and analysis |
+| NumPy | Numerical computations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
 | Scikit-learn | Machine Learning algorithms and preprocessing |
-| NLTK         | Natural Language Processing                   |
-| OpenCV       | Computer Vision and image processing          |
-| Joblib       | Model serialization                           |
-| Gradio       | Interactive Machine Learning applications     |
-| Streamlit    | Data applications and dashboards              |
+| NLTK | Natural Language Processing |
+| OpenCV | Computer Vision and image processing |
+| Joblib | Model serialization |
+| Gradio | Interactive Machine Learning applications |
+| Streamlit | Data applications and dashboards |
 
 ## 📂 10. Repository Structure
 
@@ -1020,4 +1034,4 @@ Machine Learning trainee at Innomatics Research Labs, building practical experie
 
 **Learn | Implement | Analyze | Build | Improve**
 
-\#MachineLearning #Python #DataScience #ArtificialIntelligence #ScikitLearn #NLP #ComputerVision #InnomaticsResearchLabs
+#MachineLearning #Python #DataScience #ArtificialIntelligence #ScikitLearn #NLP #ComputerVision #InnomaticsResearchLabs
