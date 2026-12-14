@@ -1,6 +1,6 @@
 # 🤖 Machine Learning Portfolio | Innomatics Research Labs
 
-<p align="center">
+<p align="center"> 
   <img src="https://img.shields.io/badge/Python-Programming-3776AB?logo=python&logoColor=white" /> 
   <img src="https://img.shields.io/badge/Machine%20Learning-Scikit--Learn-F7931E?logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/Data%20Analysis-Pandas%20%7C%20NumPy-150458?logo=pandas&logoColor=white" />
