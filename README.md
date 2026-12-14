@@ -29,7 +29,7 @@ This repository documents my learning journey in Machine Learning, starting from
 It covers the complete Machine Learning workflow:
 
 - Understanding business problems
-- Dataset collection and loading
+- Dataset collection and loading 
 - Data understanding and exploratory data analysis
 - Data cleaning and preprocessing
 - Feature engineering and feature selection
